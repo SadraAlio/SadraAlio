@@ -15,10 +15,10 @@ Hands-on Ubuntu labs covering users and permissions, systemd services and socket
 
 ---
 
-### [lensIQ](https://github.com/SadraAlio/lensIQ) — Android AI Product Scanner
-On-device product identification using ML Kit, CameraX and TensorFlow Lite. Real-time object classification with confidence scoring.
+### [lensIQ](https://github.com/SadraAlio/lensIQ) — Android Image Classification App
+Android app built with Kotlin and CameraX that uses ML Kit image labeling to classify camera images and show confidence scores on a result screen. Builds with Gradle and has been run on an Android 14 emulator.
 
-`Kotlin` `ML Kit` `CameraX` `TensorFlow Lite` `Material Design 3`
+`Kotlin` `CameraX` `ML Kit` `Material Design 3`
 
 ---
 
@@ -29,7 +29,7 @@ IT Support     Linux command line · troubleshooting · documentation
 Systems        Ubuntu · systemd · logs · permissions
 Networking     TCP/IP · DNS · ping · traceroute
 Scripting      Bash basics
-Android        Kotlin · ML Kit · CameraX · TensorFlow Lite
+Android        Kotlin · CameraX · ML Kit
 ```
 
 ---
