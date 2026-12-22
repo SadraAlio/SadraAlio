@@ -1,43 +1,41 @@
 # Hi, I'm Sadra 👋
 
-Android developer focused on AI-powered features for **e-commerce and retail apps**.
+IT support candidate based in Brno, Czechia, with hands-on Linux lab experience and a background in Android/Kotlin projects.
 
-I build production-ready Android applications using ML Kit, CameraX, TensorFlow Lite, and Kotlin — specializing in on-device intelligence that works fast, works offline, and solves real retail problems.
+I am building practical skills in Linux administration, networking, systemd and troubleshooting, and I am open to entry-level IT support, service desk and technical support roles.
 
 ---
 
 ## 🚀 Projects
 
-### [LensIQ](https://github.com/SadraAlio/lensIQ) — AI Product Scanner
-On-device product identification using ML Kit, CameraX, and TensorFlow Lite. Real-time object classification with confidence scoring. Built for retail shelf scanning and inventory recognition.
+### [Linux Home Lab](https://github.com/SadraAlio/linux-home-lab)
+Hands-on Ubuntu labs covering users and permissions, systemd services and socket activation, logs, networking, package management and Bash scripting. Includes dated troubleshooting notes and a disk-check script.
+
+`Linux` `Ubuntu` `systemd` `Bash` `Networking` `apt`
+
+---
+
+### [lensIQ](https://github.com/SadraAlio/lensIQ) — Android AI Product Scanner
+On-device product identification using ML Kit, CameraX and TensorFlow Lite. Real-time object classification with confidence scoring.
 
 `Kotlin` `ML Kit` `CameraX` `TensorFlow Lite` `Material Design 3`
 
 ---
 
-### [PriceTag](https://github.com/SadraAlio/PriceTag) — Competitor Price Intelligence
-Barcode-based price tracking with background monitoring, push alerts, and price history charts. Built for e-commerce teams monitoring market pricing without manual research.
-
-`Kotlin` `ML Kit` `Room` `WorkManager` `Retrofit` `MPAndroidChart`
-
----
-
-## 🛠 Stack
+## 🛠 Skills
 
 ```
-Language      Kotlin
-Camera        CameraX
-On-device ML  ML Kit · TensorFlow Lite
-Storage       Room Database
-Networking    Retrofit
-Background    WorkManager
-UI            Material Design 3
+IT Support     Linux command line · troubleshooting · documentation
+Systems        Ubuntu · systemd · logs · permissions
+Networking     TCP/IP · DNS · ping · traceroute
+Scripting      Bash basics
+Android        Kotlin · ML Kit · CameraX · TensorFlow Lite
 ```
 
 ---
 
-## 📬 Let's Work Together
+## 📬 Let's Connect
 
-I'm open to freelance Android projects — especially anything involving AI features, camera, or retail/e-commerce use cases.
+I am open to entry-level IT support roles and Android/Kotlin projects.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sadra_Saraei-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/sadra-saraei)
